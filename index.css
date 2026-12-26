@@ -308,7 +308,8 @@ font-size: 1vw;
 #page3{
 height: 100vh;
 width:100%;
-background-color: rgb(226, 226, 226);
+background-color: rgb(215, 218, 206);
+/* padding:4vw 0; */
 }
 
 @keyframes gooey {
@@ -323,6 +324,31 @@ background-color: rgb(226, 226, 226);
 .elem{
     height:100px;
     width:100%;
-    background-color:orangered;
+   /* border-top: 1px solid #000; */
+    border-bottom: 1px solid #000;
     position: relative;
+    display:flex;
+    align-items: center;
+    padding:0 2vw;
+    overflow: hidden;
+    
 }
+
+.elem h2{
+    font-size: 3vw;
+        z-index: 9;
+        position: relative;
+}
+.elem .overlay{
+    height: 100%;
+    width: 100%;
+    background-color: orange;
+    position: absolute;
+    left :0;
+    top: -100%;
+    transition: all ease 0.3s;
+    }
+
+    .elem:hover .overlay{
+        top:0;
+    }
