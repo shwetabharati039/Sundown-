@@ -352,3 +352,17 @@ background-color: rgb(215, 218, 206);
     .elem:hover .overlay{
         top:0;
     }
+#elem-container{
+    /* background-color: red; */
+}
+#fixed-image{
+    height:30vw;
+    width: 23vw;
+    background-color: red;
+    border-radius: 10px;
+    position: fixed;
+    z-index: 99;
+    left:50%;
+    top:25%;
+    display:none;
+}
