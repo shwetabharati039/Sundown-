@@ -10,6 +10,10 @@ html,body{
     width: 100%;
 }
 
+#main{
+    background-color: black;
+}
+
 #page1{
     min-height:100vh;
     width:100%;
@@ -17,6 +21,7 @@ html,body{
     padding: 0px 20px;
     overflow: hidden;
 }
+
 nav{
     padding:2vw 0vw;
     height: 100px;
@@ -365,4 +370,18 @@ background-color: rgb(215, 218, 206);
     left:50%;
     top:25%;
     display:none;
+    background-size: cover;
+    background-position: center;
+}
+
+#page4{
+    height: 60vh;
+    width: 100%;
+    background-color: white;
+}
+
+#page5{
+    height: 100vh;
+    width: 100%;
+    background-color: white;
 }

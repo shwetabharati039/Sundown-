@@ -6,8 +6,25 @@ const scroll = new LocomotiveScroll({
 // var image = a.getAttribute("data-image")
 // console.log(Image)
 var elemC = document.querySelector("#elem-container")
-var fixed = document.querySelector("fixed-image")
+var fixed = document.querySelector("#fixed-image")
 elemC.addEventListener("mouseenter",function(){
 // alert("heheh")
-fixed.Style,display = "display"
+   fixed.style.display = "block"
+})
+
+elemC.addEventListener("mouseleave",function(){
+    fixed.style.display = "none"
+})
+
+// var elem1 = document.querySelector("#elem1")
+// elem1.addEventListener("mouseenter",function(){
+//     var image = elem1.getAttribute("data-image")
+//     fixed.style.backgroundImage = `url(${image})`
+// })
+var elems = document.querySelectorAll(".elem")
+elems.forEach(function(e){
+    e.addEventListener("mouseenter",function(){
+        var image = e.getAttribute("data-image")
+        fixed.style.backgroundImage = `url(${image})`
+    })
 })
