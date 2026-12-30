@@ -391,7 +391,7 @@ background-color: rgb(215, 218, 206);
 #footer{
    position:fixed;
    z-index:9;
-   height:100vh;
+   height:90vh;
    width: 100%;
    background-color: #000;
    color:#fff;
@@ -408,12 +408,37 @@ flex-direction: column;
 
 #footer-div{
 
-    height:20vh;
+    height:100vh;
     width: 100%;
     background-color: red;
+    filter: blur(100px);
+    animation-name: dropdown;
+   animation-duration: 5s;
+   animation-iteration-count: infinite;
+ animation-duration: 5s;
+animation-fill-mode: forwards;
+ animation-timing-function:ease-out;
+    transform-origin: bottom;
+     
+   
+}
+
+@keyframes dropdown{
+    0% {
+      transform: translateY(-10%,5%); /* Shuru mein screen ke upar chhupa rahega */
+    }
+    100% {
+      transform: translateY(0); /* Poori screen par niche aa jayega */
+    }
 }
 #footer-bottom{
     border-top:1px solid #dadada ;
     height: 10vh;
     width: 100%;
+    filter: blur(20px);
+   transform: rotate(-8deg);
+   transform-origin: bottom-top;
+    animation-name: dropdown;
+ animation-duration: 5s;
+ 
 }
